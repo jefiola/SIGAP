@@ -1,25 +1,14 @@
 /*
-  Button
-
-  Turns on and off a light emitting diode(LED) connected to digital pin 13,
-  when pressing a pushbutton attached to pin 2.
-
-  The circuit:
-  - LED attached from pin 13 to ground through 220 ohm resistor
-  - pushbutton attached to pin 2 from +5V
-  - 10K resistor attached to pin 2 from ground
-
-  - Note: on most Arduinos there is already an LED on the board
-    attached to pin 13.
-
-  created 2005
+   created 2005
   by DojoDave <http://www.0j0.org>
   modified 30 Aug 2011
   by Tom Igoe
-
-  This example code is in the public domain.
+  modified 15 Mar 2026
+  by jefiola
 
   https://docs.arduino.cc/built-in-examples/digital/Button/
+
+  pastiin format audio udah mp3 di file MicroSD
 */
 
 #include "Arduino.h"
@@ -31,7 +20,8 @@ DFRobotDFPlayerMini myDFPlayer;
 void printDetail(uint8_t type, int value);
 
 // constants won't change. They're used here to set pin numbers:
-const int buttonPin1 = 13;  // the number of the pushbutton pin
+// for 10 buttons each numbers of the spin wheel
+const int buttonPin1 = 13;  // numbers to each pins
 const int buttonPin2 = 12;
 const int buttonPin3 = 14;
 const int buttonPin4 = 27;
@@ -67,7 +57,7 @@ void setup() {
   pinMode(buttonPin9, INPUT_PULLUP);
   pinMode(buttonPin0, INPUT_PULLUP);
 
-  FPSerial.begin(9600, SERIAL_8N1, /*rx =*/16, /*tx =*/17); ///
+  FPSerial.begin(9600, SERIAL_8N1, /*rx =*/16, /*tx =*/17);
 
   Serial.begin(115200);
 
@@ -85,7 +75,7 @@ void setup() {
   }
   Serial.println(F("DFPlayer Mini online."));
   
-  myDFPlayer.volume(30);  //Set volume value. From 0 to 30
+  myDFPlayer.volume(30);  //Range from 0 to 30
   // myDFPlayer.play(1);  //Play the first mp3
 }
 
