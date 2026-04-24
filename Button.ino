@@ -21,16 +21,16 @@ void printDetail(uint8_t type, int value);
 
 // constants won't change. They're used here to set pin numbers:
 // for 10 buttons each numbers of the spin wheel
-const int buttonPin1 = 13;  // numbers to each pins
-const int buttonPin2 = 12;
-const int buttonPin3 = 14;
-const int buttonPin4 = 27;
-const int buttonPin5 = 26;
-const int buttonPin6 = 25;
-const int buttonPin7 = 33;
-const int buttonPin8 = 32;
-const int buttonPin9 = 23;
-const int buttonPin0 = 22;
+const int buttonPin1 = 13;  // number 1
+const int buttonPin2 = 12;  // number 2
+const int buttonPin3 = 14;  // number 3
+const int buttonPin4 = 27;  // number 4
+const int buttonPin5 = 26;  // number 5
+const int buttonPin6 = 25;  // number 6
+const int buttonPin7 = 33;  // number 7
+const int buttonPin8 = 32;  // number 8
+const int buttonPin9 = 23;  // number 9
+const int buttonPin0 = 22;  // number 0
 
 // variables will change:
 int buttonState1 = 1;  // variable for reading the pushbutton status
